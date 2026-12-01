@@ -1,4 +1,4 @@
-# Ghassen Barhoumi — Portfolio
+# Ghassen Barhoumi · Portfolio
 
 AI engineering student (ESPRIT) · Applied Mathematics & Data Science (FST El Manar, ranked 8/120) · Tunis, Tunisia.
 
